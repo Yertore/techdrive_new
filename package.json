@@ -9,47 +9,27 @@
     "@mui/material": "^5.14.1",
     "@mui/styled-engine-sc": "^5.12.0",
     "@mui/x-date-pickers": "^6.10.1",
-    "@testing-library/jest-dom": "^5.17.0",
-    "@testing-library/react": "^13.4.0",
-    "@testing-library/user-event": "^13.5.0",
     "dayjs": "^1.11.9",
     "file-saver": "^2.0.5",
     "react": "^17.0.0 ||^18.2.0",
     "react-axios": "^2.0.6",
     "react-datepicker": "^4.16.0",
     "react-dom": "^17.0.0 || ^18.2.0",
-    "react-scripts": "5.0.1",
     "react-select": "^5.7.4",
     "styled-components": "^5.3.11",
-    "web-vitals": "^2.1.4",
     "xlsx": "^0.18.5"
   },
   "overrides": {
-    "axios": "^1.22.0",
-    "websocket-driver": "^0.8.3"
+    "axios": "^1.22.0"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   },
-  "eslintConfig": {
-    "extends": [
-      "react-app",
-      "react-app/jest"
-    ]
-  },
-  "browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.2"
   }
 }

@@ -17,7 +17,7 @@
     "react-dom": "^17.0.0 || ^18.2.0",
     "react-select": "^5.7.4",
     "styled-components": "^5.3.11",
-    "xlsx": "^0.18.5"
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
   },
   "overrides": {
     "axios": "^1.22.0"
